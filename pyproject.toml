@@ -1,0 +1,15 @@
+[project]
+name = "openclaw-substack-poster"
+version = "0.1.0"
+description = "CLI + OpenClaw skill for drafting/publishing Substack posts via cookie auth (no browser automation)."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "python-substack>=0.2.0",
+]
+
+[project.scripts]
+substack-poster = "openclaw_substack_poster.cli:main"
+
+[tool.uv]
+
