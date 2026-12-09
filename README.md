@@ -50,3 +50,7 @@ substack-poster publish --draft-id 123456 --send-email
 ## Status
 
 Working MVP for `draft` + `publish` is in place; next up: update/status, front-matter parsing, and OpenClaw skill wrapper scripts.
+
+## Support
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/W5D52C410W)
